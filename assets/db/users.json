@@ -1,0 +1,22 @@
+{
+    "user_68ff903e185651.99018126": {
+        "nombre": "Guillem Brasc\u00f3 Farr\u00e0s",
+        "email": "gbrascof@iesperefontdevila.cat",
+        "password": "$2y$10$m1zl8rPnb2M.vVXOyBK4wO\/rBJeZm1wt8mHatg6H5JIdzAJAADoVS",
+        "role": "admin",
+        "created_at": "2025-10-27 16:31:10",
+        "age": 15,
+        "poblacion": "Gironella",
+        "telefono": "623297078"
+    },
+    "user_68ffb279349666.38683375": {
+        "nombre": "Administrador 4tC",
+        "email": "admin@example.com",
+        "password": "$2y$10$mLwH39kvCfC6ZFwKi\/cdNeCxIJ3iwlWm4rfR9iCewCEdn4DYlU3Xe",
+        "role": "admin",
+        "created_at": "2025-10-27 18:57:13",
+        "age": 25,
+        "poblacion": "Gironella",
+        "telefono": "1"
+    }
+}
